@@ -1,0 +1,83 @@
+{
+    "programming_languages": [
+        "python", "java", "javascript", "typescript", "c++", "c#", "ruby",
+        "go", "golang", "rust", "swift", "kotlin", "scala", "r", "matlab",
+        "php", "perl", "shell", "bash", "sql", "html", "css", "dart",
+        "objective-c", "lua", "haskell", "elixir", "clojure", "groovy"
+    ],
+    "frameworks": [
+        "react", "angular", "vue", "django", "flask", "fastapi", "spring",
+        "node.js", "express", "next.js", "nuxt", "svelte", "tailwind",
+        "bootstrap", "jquery", "redux", "graphql", "rest", "asp.net",
+        "laravel", "rails", "pytorch", "tensorflow", "keras", "scikit-learn",
+        "pandas", "numpy", "streamlit", "gradio", "langchain", "llamaindex",
+        "hugging face", "transformers", "sentence-bert", "sbert",
+        "plotly", "matplotlib", "tableau", "jupyter"
+    ],
+    "databases": [
+        "mysql", "postgresql", "postgres", "mongodb", "redis", "elasticsearch",
+        "sqlite", "oracle", "sql server", "dynamodb", "cassandra",
+        "neo4j", "firebase", "supabase", "pinecone", "weaviate",
+        "chromadb", "milvus", "qdrant", "faiss", "nosql",
+        "vector database"
+    ],
+    "cloud_platforms": [
+        "aws", "amazon web services", "sagemaker",
+        "azure", "gcp", "google cloud", "vertex ai",
+        "heroku", "vercel", "netlify", "digitalocean", "cloudflare",
+        "ec2", "s3", "lambda"
+    ],
+    "tools": [
+        "git", "github", "gitlab", "docker", "kubernetes",
+        "jenkins", "terraform", "ansible", "nginx", "apache",
+        "linux", "unix", "jira", "confluence", "slack", "figma",
+        "postman", "swagger", "webpack", "vite", "npm", "yarn",
+        "pip", "conda", "poetry", "mlflow", "weights & biases",
+        "wandb"
+    ],
+    "data_science": [
+        "machine learning", "deep learning",
+        "nlp", "natural language processing",
+        "computer vision", "data analysis", "data visualization",
+        "statistics", "statistical analysis",
+        "a/b testing", "ab testing",
+        "feature engineering", "model deployment", "mlops",
+        "data pipeline", "etl", "data warehouse", "big data",
+        "spark", "apache spark", "hadoop", "airflow", "dbt",
+        "snowflake", "databricks",
+        "neural network", "transformer", "bert", "gpt", "llm",
+        "large language model", "prompt engineering",
+        "reinforcement learning", "recommendation system",
+        "time series", "clustering", "classification", "regression",
+        "random forest", "xgboost", "lightgbm", "svm", "knn", "pca",
+        "embeddings", "text classification", "entity extraction",
+        "named entity recognition", "ner",
+        "semantic search", "text similarity", "sentiment analysis",
+        "model monitoring", "model performance"
+    ],
+    "devops": [
+        "ci/cd", "ci cd", "devops", "sre",
+        "monitoring", "logging", "grafana", "prometheus",
+        "datadog", "new relic", "splunk", "elk stack",
+        "microservices", "serverless", "api gateway",
+        "distributed computing"
+    ],
+    "design": [
+        "ui/ux", "user interface", "user experience", "wireframe",
+        "prototype", "figma", "sketch", "adobe xd", "photoshop",
+        "illustrator", "responsive design", "accessibility", "design system"
+    ],
+    "soft_skills": [
+        "leadership", "communication", "teamwork", "problem solving",
+        "problem-solving", "critical thinking", "project management",
+        "agile", "scrum", "kanban", "mentoring", "mentor",
+        "presentation", "negotiation", "time management",
+        "collaboration", "cross-functional", "adaptability",
+        "technical documentation", "code review"
+    ],
+    "management": [
+        "product management", "program management", "stakeholder management",
+        "stakeholder", "roadmap", "okr", "kpi", "budget",
+        "resource planning", "risk management", "strategic planning"
+    ]
+}

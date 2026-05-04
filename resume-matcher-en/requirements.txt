@@ -1,0 +1,15 @@
+streamlit
+pandas
+numpy
+scikit-learn
+spacy>=3.7,<4.0
+nltk
+sentence-transformers
+torch
+PyPDF2
+pdfplumber
+faiss-cpu
+plotly
+wordcloud
+matplotlib
+pillow
